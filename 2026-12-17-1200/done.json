@@ -1,8 +1,8 @@
 {
   "key": "2026-12-17-1200",
+  "source": "muse",
+  "state": "done",
   "scenes": [
     "scene_04.jpg"
-  ],
-  "completed_at_kst": "2026-12-17T09:22:18+09:00",
-  "note": "photoreal re-enactment, visually checked: no readable text/logo"
+  ]
 }

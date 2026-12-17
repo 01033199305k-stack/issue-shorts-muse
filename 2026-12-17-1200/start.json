@@ -1,8 +1,5 @@
 {
   "key": "2026-12-17-1200",
-  "scenes": [
-    4
-  ],
-  "started_at_kst": "2026-12-17T09:21:17+09:00",
-  "note": "detected muse scene; photoreal re-enactment"
+  "source": "muse",
+  "state": "started"
 }
