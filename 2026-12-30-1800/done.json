@@ -1,0 +1,14 @@
+{
+ "key": "2026-12-30-1800",
+ "scenes": [
+  1
+ ],
+ "format": "image",
+ "files": [
+  "scene_01.jpg.b64"
+ ],
+ "owner": "징이",
+ "note": "video generation blocked in scheduled path (scheduled_video_not_available); photo fallback",
+ "sha256": "0fdacee28e643bc56411f1711f05e2b6c592852fc1ba7ef2d502babf0e1f65cd",
+ "completed_at_kst": "2026-12-30T15:23:47.920555+09:00"
+}
