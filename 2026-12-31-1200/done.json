@@ -1,0 +1,38 @@
+{
+  "owner": "징이",
+  "key": "2026-12-31-1200",
+  "scenes": [
+    {
+      "segment": 2,
+      "file": "scene_02.jpg.b64",
+      "format": "image",
+      "sha256": "3777221084ba5eeb5ed7809ecac36ed8c229b86fdd7345b5d17d1536ce2edb13"
+    },
+    {
+      "segment": 4,
+      "file": "scene_04.jpg.b64",
+      "format": "image",
+      "sha256": "235a78a3bfe75bc4534c56c49fb5fe5f7ccb56dc2d864fb8be0fb401be1f524d"
+    },
+    {
+      "segment": 6,
+      "file": "scene_06.jpg.b64",
+      "format": "image",
+      "sha256": "77eb52d22e1c2d323a1ce208aa79bdacc1d59639a561b17ab0524c310ed460cb"
+    },
+    {
+      "segment": 8,
+      "file": "scene_08.jpg.b64",
+      "format": "image",
+      "sha256": "2b63822e15e81ad014b01e0ddacf3733b644681a1b74da8a80627109c0b3c0ed"
+    },
+    {
+      "segment": 9,
+      "file": "scene_09.jpg.b64",
+      "format": "image",
+      "sha256": "aeffeca6ac1e65f4813d13aa064958b8961c1215bab1d2b5406061c5a1f44ac1"
+    }
+  ],
+  "completed_at": "2026-12-31T09:24:07.696481+09:00",
+  "video_fallback_reason": "scheduled_video_not_available"
+}
